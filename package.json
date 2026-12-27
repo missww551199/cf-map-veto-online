@@ -1,0 +1,14 @@
+{
+  "name": "cf-map-veto-online",
+  "version": "2.0.0",
+  "private": true,
+  "description": "穿越火线 BO3 线上禁图选图房间：双人各自出拳，实时同步禁图与选图。",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
